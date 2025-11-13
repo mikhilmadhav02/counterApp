@@ -1,0 +1,13 @@
+<div class="main-container">
+    <div class="counter-tab mb-5">
+           <div [class.animate]="animate" class="counter-text">{{counter}}</div>
+            <div class="button-text">
+                <button [title]="'click to decrement the value'" class="btn btn-primary rounded-pill button-text1" (click)="clicked('-')">-</button>
+                <button class="btn btn-primary ms-4 button-text2 " [disabled]="counter == 0" (click)="clicked('reset')">Reset</button>
+                <button [title]="'click to increment the value'" class="btn btn-lg btn-primary rounded-pill ms-4 button-text" (click)="clicked('+')">+</button>
+            </div>
+    </div>
+    <div class="history mt-5">
+            <app-history [history]="historyDetails" (historyCleared)="historyCleared($event)"></app-history>
+    </div>
+</div>

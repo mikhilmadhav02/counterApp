@@ -1,0 +1,49 @@
+.main-container{
+    width:99%;
+    height:900px;
+    background-color: #e1e9f7;
+    margin-top: 10px;
+    margin-left: .5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.counter-tab{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: 35%;
+    height: 35%;
+    border-radius:60%;
+    border: 5px solid #ced4da;
+}
+.counter-text{
+    font-size:120px;
+    display: inline-block;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.counter-text.animate {
+    transform: scale(1.5);   
+    color: #f6d605;        
+  }
+.history{
+    width: 57%;
+    height: 35%;
+    background-color: white;
+    border-radius:2%;
+    border: 5px solid #ced4da;
+}
+.button-text{
+    font-size:x-large;
+    padding: 8px 19px;
+}
+.button-text2{
+    font-size:x-large;
+}
+.button-text1{
+    font-size:x-large;
+    padding: 8px 22px;
+}

@@ -1,0 +1,9 @@
+.navBar{
+    width:100%;
+    height:70px;
+    background-color: rgb(119, 119, 247);
+}
+.navBarText{
+    color: rgb(228, 223, 223);
+    font-size:xx-large;
+}

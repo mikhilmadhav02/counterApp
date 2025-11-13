@@ -1,0 +1,18 @@
+<div class="main-container">
+    <div style="display: flex; align-items: center; justify-content: space-between; align-content: center; " class="mt-3 ms-4 me-4">
+        <div class="audit-text ">Audit Logs<span class="audit-count">({{history.length>1 ? history.length+' results ' : history.length+' result '}}found):-</span> </div>
+        <button [disabled]="history.length == 0" class="btn btn-primary ps-4 pe-4" (click)="clear($event)">Clear</button>
+    </div>
+
+   <div *ngIf="history.length" class="history-tab mt-2" >
+    <div  *ngFor="let item of history; let index = index" class=" ms-5 mt-1 " >
+        <div >
+          <span class="index">{{index+1 + '.  '}} </span>
+          <span class="value">{{item}}</span>
+        </div>
+    </div>
+   </div>    
+   <div *ngIf="!history.length"  class="noDataText">
+    No history available!!!
+   </div>
+</div>

@@ -1,0 +1,29 @@
+.main-container{
+    width: 100%;
+    height: 100%;
+}
+.history-tab{
+    padding-left:150px;
+    display: flex;
+    color: #616060;
+    flex-direction: column;
+    font-size:23px;
+    height: 70%;
+    overflow-y: auto;
+   
+}
+.audit-text{
+font-size:30px;
+}
+.noDataText{
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:23px;
+    color: #616060;
+}
+.audit-count{
+    font-size: 23px;
+    color: grey;
+}
